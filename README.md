@@ -70,11 +70,3 @@
 
 - Working together on **GRC automation**, access-risk tooling and web projects
 - Talking about SoD, SAP Security or audit tooling with anyone
-
----
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rohannath1&theme=dark&hide_border=true" alt="GitHub streak">
-</p>
