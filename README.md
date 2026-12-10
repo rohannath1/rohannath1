@@ -76,8 +76,11 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rohannath1&count_private=true&show_icons=true&hide_border=true&theme=default" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohannath1&layout=compact&hide_border=true&theme=default" alt="Top languages">
+  <img src="./profile-summary-card-output/default/0-profile-details.svg" alt="Profile details">
+</p>
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/default/3-stats.svg" alt="GitHub stats">
+  <img height="180" src="./profile-summary-card-output/default/1-repos-per-language.svg" alt="Repos per language">
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=rohannath1&hide_border=true" alt="GitHub streak">
